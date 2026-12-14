@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,True_Negatives,False_Positives,False_Negatives,True_Positives
+XGBoost,0.8641304347826086,0.8888888888888888,0.8627450980392157,0.8756218905472637,0.9227642276422764,71,11,14,88

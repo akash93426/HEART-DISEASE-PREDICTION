@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,True_Negatives,False_Positives,False_Negatives,True_Positives
+TabNet,0.7717391304347826,0.7884615384615384,0.803921568627451,0.7961165048543689,0.8355451936872309,60,22,20,82
