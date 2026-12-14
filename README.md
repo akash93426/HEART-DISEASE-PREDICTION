@@ -93,3 +93,13 @@ GitHub: "@akash93426" (https://github.com/akash93426)
 ## ⭐ If you find this project interesting, feel free to explore the repository.
 
 CardioCare AI – Predict. Explain. Understand.
+
+## 📸 Application Screenshots
+
+### Dashboard
+
+![CardioCare AI Dashboard](Screenshot%202026-11-12%20150739.png)
+
+### Prediction Interface
+
+![Prediction Interface](Screenshot%202026-11-12%20151614.png)
