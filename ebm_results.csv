@@ -1,2 +1,0 @@
-Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,True_Negatives,False_Positives,False_Negatives,True_Positives
-Explainable Boosting Machine (EBM),0.8967391304347826,0.9108910891089109,0.9019607843137255,0.9064039408866995,0.9311334289813485,73,9,10,92
