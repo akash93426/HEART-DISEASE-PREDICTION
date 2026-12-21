@@ -1,2 +1,0 @@
-Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,True_Negatives,False_Positives,False_Negatives,True_Positives
-Quadratic Discriminant Analysis (QDA),0.8586956521739131,0.8653846153846154,0.8823529411764706,0.8737864077669902,0.8896461023433764,68,14,12,90
